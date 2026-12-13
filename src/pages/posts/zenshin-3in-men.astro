@@ -43,8 +43,8 @@ const postTitle = (post.data.title as string | undefined) || "医療脱毛の比
 						</tr></tbody>
 					</table>
 					<div class="btn-row">
-						<a class="btn-line" href="#rank1">詳しく見る</a>
-						<a class="btn" href="https://www.mens.frey-a.jp/menu/" rel="sponsored noopener" target="_blank">公式サイトを見る</a>
+						<a class="btn-line" href="#rank1">詳しく見る<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 L8 10.5 L12.5 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+						<a class="btn" href="https://www.mens.frey-a.jp/menu/" rel="sponsored noopener" target="_blank">公式サイトを見る<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 					</div>
 				</section>
 
@@ -65,8 +65,8 @@ const postTitle = (post.data.title as string | undefined) || "医療脱毛の比
 						</tr></tbody>
 					</table>
 					<div class="btn-row">
-						<a class="btn-line" href="#rank2">詳しく見る</a>
-						<a class="btn" href="https://www.mens-rize.com/price/" rel="sponsored noopener" target="_blank">公式サイトを見る</a>
+						<a class="btn-line" href="#rank2">詳しく見る<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 L8 10.5 L12.5 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+						<a class="btn" href="https://www.mens-rize.com/price/" rel="sponsored noopener" target="_blank">公式サイトを見る<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 					</div>
 				</section>
 
@@ -87,8 +87,8 @@ const postTitle = (post.data.title as string | undefined) || "医療脱毛の比
 						</tr></tbody>
 					</table>
 					<div class="btn-row">
-						<a class="btn-line" href="#rank3">詳しく見る</a>
-						<a class="btn" href="https://www.homme.reginaclinic.jp/price/" rel="sponsored noopener" target="_blank">公式サイトを見る</a>
+						<a class="btn-line" href="#rank3">詳しく見る<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 L8 10.5 L12.5 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+						<a class="btn" href="https://www.homme.reginaclinic.jp/price/" rel="sponsored noopener" target="_blank">公式サイトを見る<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 					</div>
 				</section>
 			<p class="src-note">※2026年12月12日時点：Googleマップ情報を基に算出（点数は口コミ件数で重みづけした平均、件数は全院合計）</p>
@@ -679,6 +679,7 @@ const postTitle = (post.data.title as string | undefined) || "医療脱毛の比
 				.lp3 .btn-row { flex-direction: column; gap: 10px; margin-top: 12px; }
 				.lp3 .btn-row .btn, .lp3 .btn-row .btn-line { flex: none; width: 100%; box-sizing: border-box; }
 				.lp3 .btn, .lp3 .btn-line { min-height: 46px; padding: 8px 40px 8px 16px; font-size: 16px; }
+				.lp3 .btn .chev, .lp3 .btn-line .chev { right: 14px; width: 22px; height: 22px; }
 				.lp3 .btn-line .chev, .lp3 .btn .chev { right: 14px; width: 22px; height: 22px; }
 				.lp3 .cta { padding: 12px; font-size: 15px; margin-top: 12px; }
 				/* ここがポイント */
@@ -698,8 +699,11 @@ const postTitle = (post.data.title as string | undefined) || "医療脱毛の比
 				.lp3 .mach-next { right: 4px; }
 				/* タブの中の表 */
 				.lp3 .dt-tabs__tab, .lp3 .lp-dt .dt-tabs__tab { font-size: 12px; padding: 9px 2px; }
-				.lp3 .dt-tabs .dt-root thead th:first-child, .lp3 .dt-tabs .dt-root tbody tr > th:first-child { width: 84px; min-width: 84px; max-width: 84px; padding: 4px 2px; }
-				.lp3 .dt-tabs .dt-logo img { width: 56px; }
+				.lp3 .dt-tabs .dt-root thead th:first-child, .lp3 .dt-tabs .dt-root tbody tr > th:first-child { width: 92px; min-width: 92px; max-width: 92px; padding: 6px 3px; }
+				.lp3 .dt-tabs .dt-logoline { flex-direction: column; gap: 2px; }
+				.lp3 .dt-tabs .dt-logo img { width: 64px; }
+				.lp3 .dt-tabs .dt-logo img.dt-rank { width: 24px; height: auto; }
+				.lp3 .dt-tabs .dt-logo a.dt-name { font-size: 11px; line-height: 1.3; word-break: break-all; }
 				.lp3 .dt-tabs .dt-root td { font-size: 12px; }
 				.lp3 .dt-tabs [data-tab-title^="料金"] .dt-sym { width: 26px; height: 26px; margin: 0 0 2px; }
 				.lp3 .dt-tabs .dt-root td a.dt-mini { width: 68px; padding: 7px 2px; font-size: 11px; }
